@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yang Zhao’s research on graph retrieval, agent memory, and cost-aware evaluation of LLM post-training.">
+  <title>Yang Zhao · Research</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="figures.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#research">Skip to research</a>
+  <div class="page">
+    <header class="intro">
+      <h1>Yang Zhao</h1>
+      <p>I am a research scientist at <a href="https://www.a-star.edu.sg/">A*STAR</a> <a href="https://www.a-star.edu.sg/artc">ARTC</a> working on knowledge graph retrieval, long-term memory for AI agents, and cost-aware audits of LLM post-training. I lead applied projects with industry partners in advanced manufacturing, building and validating prototypes with methods such as GraphRAG and physics-informed neural networks (PINNs).</p>
+      <p>I received my Ph.D. in Computer Science and MBA from <a href="https://www.ntu.edu.sg/">Nanyang Technological University (NTU)</a>, and my M.Sc. in Electrical and Computer Engineering from the <a href="https://nus.edu.sg/">National University of Singapore (NUS)</a>.</p>
+      <nav class="profile-links" aria-label="Contact and profile links">
+        <a href="mailto:yangzhaohnu@gmail.com"><img class="link-icon" src="assets/icons/envelope.svg" width="16" height="16" alt="">Email</a>
+        <a href="https://scholar.google.com/citations?user=JEG76EoAAAAJ&amp;hl=en"><img class="link-icon" src="assets/icons/googlescholar.svg" width="16" height="16" alt="">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/yang-zhao-a70235b2/"><img class="link-icon" src="assets/icons/linkedin.svg" width="16" height="16" alt="">LinkedIn</a>
+      </nav>
+    </header>
+
+    <main id="research" tabindex="-1">
+      <h2>Selected Research</h2>
+
+      <article class="paper" id="clause">
+        <div class="paper-details">
+          <h3><a href="https://arxiv.org/abs/2509.21035v2">CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering</a></h3>
+          <p><strong>Yang Zhao</strong>, Chengxiao Dai, Wei Zhuo, Yue Xiu, Dusit Niyato</p>
+          <p class="publication"><strong>ICLR 2026</strong> · <a class="code-link" href="https://github.com/Erikdai/clause" aria-label="CLAUSE code on GitHub"><img class="link-icon" src="assets/icons/github.svg" width="16" height="16" alt="">Code</a></p>
+        </div>
+        <figure>
+          <a class="figure-link" href="assets/clause-fig1.png" aria-label="Enlarge CLAUSE architecture">
+            <img src="assets/clause-fig1.png" width="1009" height="607" alt="CLAUSE coordinates three agents that construct a subgraph, navigate paths, and select context for a reader under resource limits.">
+          </a>
+          <figcaption class="visually-hidden">CLAUSE architecture</figcaption>
+        </figure>
+      </article>
+
+      <article class="paper" id="shardmemo">
+        <div class="paper-details">
+          <h3><a href="https://aclanthology.org/2026.findings-emnlp.1806/">ShardMemo: Scope-Before-Routing for Agentic Memory Retrieval</a></h3>
+          <p><strong>Yang Zhao</strong>, Chengxiao Dai, Mengying Kou, Yue Xiu, Dusit Niyato</p>
+          <p class="publication"><strong>Findings of EMNLP 2026</strong> · <a class="code-link" href="https://github.com/Erikdai/shardmemo" aria-label="ShardMemo code on GitHub"><img class="link-icon" src="assets/icons/github.svg" width="16" height="16" alt="">Code</a></p>
+        </div>
+        <figure>
+          <a class="figure-link" href="assets/shardmemo-fig1.png" aria-label="Enlarge ShardMemo retrieval pipeline">
+            <img src="assets/shardmemo-fig1.png" width="2592" height="1332" loading="lazy" alt="ShardMemo filters shards by scope before a learned router selects which eligible shards to search.">
+          </a>
+          <figcaption class="visually-hidden">ShardMemo retrieval pipeline</figcaption>
+        </figure>
+      </article>
+
+      <article class="paper" id="schemaforge">
+        <div class="paper-details">
+          <h3><a href="https://arxiv.org/abs/2508.01815v2">From Graph Retrieval to Schema Realization: Counterfactual Validation for Text-to-SPARQL over Heterogeneous Knowledge Graphs</a></h3>
+          <p><strong>Yang Zhao</strong>, Chengxiao Dai, Yue Xiu, Dusit Niyato</p>
+          <p class="publication"><strong>arXiv v2, 2026</strong></p>
+        </div>
+        <figure>
+          <a class="figure-link" href="assets/schemaforge-v2-fig1.png" aria-label="Enlarge SchemaForge architecture">
+            <img src="assets/schemaforge-v2-fig1.png" width="1486" height="574" alt="SchemaForge routes subquestions to candidate graphs, aligns a schema slice, and verifies generated SPARQL before execution.">
+          </a>
+          <figcaption class="visually-hidden">SchemaForge architecture</figcaption>
+        </figure>
+      </article>
+
+      <article class="paper" id="memorepair">
+        <div class="paper-details">
+          <h3><a href="https://arxiv.org/abs/2605.07242v1">MemoRepair: Barrier-First Cascade Repair in Agentic Memory</a></h3>
+          <p><strong>Yang Zhao</strong>, Chengxiao Dai, Mengying Kou, Yue Xiu</p>
+          <p class="publication"><strong>arXiv preprint, 2026</strong></p>
+        </div>
+        <figure>
+          <a class="figure-link" href="assets/memorepair-fig1.png" aria-label="Enlarge the MemoRepair workflow">
+            <img src="assets/memorepair-fig1.png" width="1532" height="636" loading="lazy" alt="MemoRepair traces affected memories after a source update, withdraws them, and republishes validated replacements.">
+          </a>
+          <figcaption class="visually-hidden">MemoRepair workflow</figcaption>
+        </figure>
+      </article>
+
+      <article class="paper" id="resight">
+        <div class="paper-details">
+          <h3><a href="https://openreview.net/pdf?id=4ihDGJ5CAY">What Early Stopping Hides: Cost-Aware Auditing in Post-Training</a></h3>
+          <p><strong>Yang Zhao</strong>, Chengxiao Dai, Mengying Kou, Yue Xiu</p>
+          <p class="publication"><strong>Manuscript</strong></p>
+        </div>
+        <figure>
+          <a class="figure-link" href="assets/resight-fig2.png" aria-label="Enlarge the ReSight system diagram">
+            <img src="assets/resight-fig2.png" width="2205" height="1172" loading="lazy" alt="ReSight system diagram showing early screening of candidate training runs, followed by sampling, resuming, and evaluating stopped runs to estimate missed updates.">
+          </a>
+          <figcaption class="visually-hidden">ReSight system diagram</figcaption>
+        </figure>
+      </article>
+    </main>
+
+    <footer class="background" id="funding" aria-labelledby="funding-heading">
+      <h2 id="funding-heading">Funding</h2>
+      <ul class="funding-list" role="list">
+        <li>
+          <strong>Career Development Fund</strong> · A*STAR · PI
+          <p>Explainable Large Language Model–Guided Optimization for Heating, Ventilation and Air Conditioning (HVAC) Systems in Cleanroom Operations</p>
+        </li>
+        <li>
+          <strong>PI Development Grant</strong> · A*STAR · PI
+          <p>Optimizing GreenGPT for Industrial Symbiosis and Comprehensive Resource Utilization Solutions</p>
+        </li>
+        <li>
+          <strong>RIE 2025 Manufacturing, Trade, and Connectivity (MTC) Individual Research Grant &amp; Young Individual Research Grant</strong> · NRF Singapore · Co-PI
+          <p>Engineering sulfonated porous solids for proton conductive membrane</p>
+        </li>
+        <li>
+          <strong>Industry Alignment Fund – Industry Collaboration Projects (IAF–ICP)</strong> · A*STAR · Co-PI
+          <p>Value Chain Transparency for a Sustainable Economy</p>
+        </li>
+      </ul>
+    </footer>
+  </div>
+
+  <dialog class="figure-dialog" aria-labelledby="figure-caption">
+    <form method="dialog"><button type="submit" autofocus>Close figure</button></form>
+    <figure>
+      <img alt="">
+      <figcaption id="figure-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
