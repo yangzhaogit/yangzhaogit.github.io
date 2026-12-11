@@ -41,8 +41,9 @@ a:hover { text-decoration: underline; }
 .intro .profile-links { margin-top: .7rem; }
 .profile-photo {
   position: relative;
-  grid-area: 1 / 2 / span 4;
-  align-self: center;
+  grid-area: 2 / 2 / span 3;
+  align-self: start;
+  margin-top: .7rem;
   width: 100%;
   aspect-ratio: 4 / 5;
   overflow: hidden;
@@ -141,10 +142,10 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 34rem) {
-  .intro { grid-template-columns: max-content 4.5rem minmax(0, 1fr); column-gap: .9rem; }
-  .intro h1 { grid-row: 1; align-self: center; }
-  .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
-  .profile-photo { grid-row: 1; }
+  .intro { grid-template-columns: minmax(0, 1fr) 4.5rem; column-gap: .9rem; }
+  .intro > h1, .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
+  .intro > p:first-of-type { grid-column: 1; }
+  .profile-photo { grid-row: 2; }
   .page { width: calc(100% - 2rem); }
   .paper { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-bottom: 1rem; }
   .paper figure { width: min(100%, 15rem); }
