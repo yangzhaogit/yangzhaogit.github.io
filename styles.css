@@ -32,7 +32,8 @@ a:hover { text-decoration: underline; }
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 8.5rem;
-  column-gap: 1.75rem;
+  column-gap: 1.35rem;
+  max-width: 46rem;
   margin-bottom: 2.65rem;
 }
 .intro > h1, .intro > p, .intro > .profile-links { grid-column: 1; }
@@ -41,21 +42,21 @@ a:hover { text-decoration: underline; }
 .profile-photo {
   position: relative;
   grid-area: 1 / 2 / span 4;
-  align-self: start;
+  align-self: center;
   width: 100%;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: .2rem;
 }
-/* Display a full-length 496 × 620 crop at (632, 460) in the original photograph. */
+/* Display the 640 × 800 crop at (560, 280), preserving the subject and garden. */
 .profile-photo img {
   position: absolute;
   display: block;
-  width: 326.6129%;
+  width: 253.125%;
   max-width: none;
   height: auto;
-  left: -127.4194%;
-  top: -74.1935%;
+  left: -87.5%;
+  top: -35%;
 }
 .intro a, .code-link { color: #000; }
 .intro a { font-weight: 700; }
@@ -140,7 +141,7 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 34rem) {
-  .intro { grid-template-columns: minmax(0, 1fr) 4.5rem; column-gap: .9rem; }
+  .intro { grid-template-columns: max-content 4.5rem minmax(0, 1fr); column-gap: .9rem; }
   .intro h1 { grid-row: 1; align-self: center; }
   .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
   .profile-photo { grid-row: 1; }
