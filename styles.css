@@ -63,6 +63,7 @@ a:hover { text-decoration: underline; }
 }
 .intro a, .code-link, .funding-list a { color: #000; }
 .intro a { font-weight: 700; }
+.intro .profile-links a { font-weight: 400; }
 .intro .education a { text-decoration-skip-ink: none; text-underline-offset: .2em; }
 .profile-links { display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
 .link-icon { width: 1em; height: 1em; margin-inline-end: .32em; vertical-align: -.14em; }
