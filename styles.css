@@ -46,7 +46,7 @@ a:hover { text-decoration: underline; }
   align-self: start;
   justify-self: center;
   margin-top: .7rem;
-  width: 8.5rem;
+  width: 8rem;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: .2rem;
@@ -152,7 +152,7 @@ a:hover { text-decoration: underline; }
   .intro { grid-template-columns: minmax(0, 1fr) 4.5rem; column-gap: .9rem; }
   .intro > h1, .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
   .intro > p:first-of-type { grid-column: 1; }
-  .profile-photo { grid-row: 2; width: 4.5rem; }
+  .profile-photo { grid-row: 2; width: 4.25rem; }
   .page { width: calc(100% - 2rem); }
   .paper { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-bottom: 1rem; }
   .paper figure { width: min(100%, 15rem); }
