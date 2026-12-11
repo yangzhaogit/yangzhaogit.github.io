@@ -29,8 +29,34 @@ a:hover { text-decoration: underline; }
   padding-block: 3.5rem 3rem;
 }
 
-.intro { margin-bottom: 2.65rem; }
-.intro p { max-width: 36rem; margin-block: .7rem; }
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8.5rem;
+  column-gap: 1.75rem;
+  margin-bottom: 2.65rem;
+}
+.intro > :not(.profile-photo) { grid-column: 1; }
+.intro p { max-width: 36rem; margin-top: .7rem; }
+.intro .profile-links { margin-top: .7rem; }
+.profile-photo {
+  position: relative;
+  grid-area: 1 / 2 / span 4;
+  align-self: start;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: .2rem;
+}
+/* Display the 216 × 270 crop at (772, 460) in the original photograph. */
+.profile-photo img {
+  position: absolute;
+  display: block;
+  width: 750%;
+  max-width: none;
+  height: auto;
+  left: -357.4074%;
+  top: -170.3704%;
+}
 .intro a, .code-link { color: #000; }
 .intro a { font-weight: 700; }
 .profile-links { display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
@@ -114,6 +140,10 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 34rem) {
+  .intro { grid-template-columns: minmax(0, 1fr) 4.5rem; column-gap: .9rem; }
+  .intro h1 { grid-row: 1; align-self: center; }
+  .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
+  .profile-photo { grid-row: 1; }
   .page { width: calc(100% - 2rem); }
   .paper { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-bottom: 1rem; }
   .paper figure { width: min(100%, 15rem); }
