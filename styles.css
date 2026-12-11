@@ -31,7 +31,7 @@ a:hover { text-decoration: underline; }
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 6.625rem;
+  grid-template-columns: minmax(0, 1fr) 8.5rem;
   column-gap: 1.75rem;
   margin-bottom: 2.65rem;
 }
@@ -43,19 +43,19 @@ a:hover { text-decoration: underline; }
   grid-area: 1 / 2 / span 4;
   align-self: start;
   width: 100%;
-  aspect-ratio: 5 / 8;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: .2rem;
 }
-/* Display the full-length 390 × 624 crop at (685, 456) in the original photograph. */
+/* Display a full-length 496 × 620 crop at (632, 460) in the original photograph. */
 .profile-photo img {
   position: absolute;
   display: block;
-  width: 415.3846%;
+  width: 326.6129%;
   max-width: none;
   height: auto;
-  left: -175.641%;
-  top: -73.0769%;
+  left: -127.4194%;
+  top: -74.1935%;
 }
 .intro a, .code-link { color: #000; }
 .intro a { font-weight: 700; }
@@ -140,7 +140,7 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 34rem) {
-  .intro { grid-template-columns: minmax(0, 1fr) 3.5rem; column-gap: .9rem; }
+  .intro { grid-template-columns: minmax(0, 1fr) 4.5rem; column-gap: .9rem; }
   .intro h1 { grid-row: 1; align-self: center; }
   .intro > p, .intro > .profile-links { grid-column: 1 / -1; }
   .profile-photo { grid-row: 1; }
