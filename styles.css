@@ -35,7 +35,7 @@ a:hover { text-decoration: underline; }
   column-gap: 1.75rem;
   margin-bottom: 2.65rem;
 }
-.intro > :not(.profile-photo) { grid-column: 1; }
+.intro > h1, .intro > p, .intro > .profile-links { grid-column: 1; }
 .intro p { max-width: 36rem; margin-top: .7rem; }
 .intro .profile-links { margin-top: .7rem; }
 .profile-photo {
